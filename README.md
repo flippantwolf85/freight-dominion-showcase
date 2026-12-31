@@ -51,6 +51,26 @@ Nova Meridian Electronics needs 1,800 pounds of freight moved from Savannah to F
 4. **Invoice at delivery.** The brokerage issues one $7,600 customer invoice when the final road leg is delivered. The game also records the two internal bills and matching receivables, plus the bills for the outside flight, Miami handling and delivery truck.
 5. **Collect and reconcile.** The customer pays the full $7,600 and the two internal bills settle. The booking estimated $3,474.78 in direct shipment costs at group level, leaving $4,125.22 before company overhead. The consolidated figures eliminate the $900 trucking charge and $180 handling charge between sister companies while retaining the underlying operating costs.
 
+### The shipment in game
+
+These four screens come from the same completed shipment. Select any image to see it full size.
+
+![1. Brokerage booking](screenshots/shipment-brokerage-booking.png)
+
+*INT-000001 shows the $7,600 customer booking, its three transport legs, and the carrier charges.*
+
+![2. Trucking dispatch](screenshots/shipment-trucking-dispatch.png)
+
+*Truck NORTH-01 carried the Savannah–Atlanta leg. The job closeout shows the $900 paid by the brokerage on the internal invoice.*
+
+![3. Forwarding handoff](screenshots/shipment-forwarding-handoff.png)
+
+*The shipment timeline shows the truck arriving an hour before Atlanta’s intake cutoff and the affiliate terminal releasing the freight for its flight to Miami.*
+
+![4. Paid customer invoice](screenshots/shipment-paid-invoice.png)
+
+*Nova Meridian Electronics’ invoice INV-000001 shows $7,600 paid and a $0.00 remaining balance.*
+
 ## Finance and cash flow
 
 A profitable job can still leave you short of cash. If the carrier gets paid before the shipper pays you, the gap shows up in the forecast. These decisions apply across the businesses you run.
