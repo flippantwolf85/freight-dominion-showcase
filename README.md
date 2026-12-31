@@ -10,6 +10,37 @@ The decisions are the game. Will a cheaper carrier still make the cutoff? Can a 
 
 *Open a shipment from the network map and review a recovery option when a connection is at risk.*
 
+## Founder campaigns, Sandbox and company growth
+
+Start with one operating business, keep it independent, or grow it into a group. Choose a home market and specialty to shape your opening budget and the work available on day one.
+
+### Founder campaigns
+
+Choose Guided Start for help with the opening job, or Regular Start to go straight to the company workspace and check Career briefing when you need it. Chapters track the work you do in that business. A forwarder starts by moving freight for an international customer and collecting payment. A trucking founder dispatches a first load, then works toward fleet expansion.
+
+### Sandbox
+
+Start as an independent business or create a holding company with its first operating subsidiary. You can use the tools for your chosen operation from day one and set your own goals. Cash, equipment, capacity and supplier qualifications still affect the work you can take.
+
+### Example of growing a trucking company into a group
+
+1. **Get the carrier running.** Book and deliver your first loads. In the trucking campaign, complete First Customer and add a second tractor to unlock company expansion.
+2. **Form the parent company.** Go to Business → Companies → Launch a company. Use Capital & ownership to bring your original carrier under the holding company.
+3. **Fund a new business.** Launch a subsidiary with its own specialty, home market and opening budget. Review where the money comes from and how much cash the funding company will have left.
+4. **Run the group.** Switch between the operating companies to see their own staff, equipment, bills and profit. For example, the group’s brokerage can win a shipper’s work and use its trucking subsidiary for an eligible road leg.
+
+![Trucking founder career briefing](screenshots/founder-career-briefing.png)
+
+*The first chapter shows a local load, its deadlines and the route to dispatch.*
+
+![Sandbox career setup](screenshots/sandbox-career-setup.png)
+
+*Choose the play style and ownership when starting a new career.*
+
+![Company ownership workspace](screenshots/company-ownership-workspace.png)
+
+*Open the Companies workspace to see group net worth, owner cash and the number of operating businesses.*
+
 ## Finance and cash flow
 
 A profitable job can still leave you short of cash. If the carrier gets paid before the shipper pays you, the gap shows up in the forecast. These decisions apply across the businesses you run.
