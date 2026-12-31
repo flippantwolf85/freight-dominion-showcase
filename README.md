@@ -41,6 +41,16 @@ Start as an independent business or create a holding company with its first oper
 
 *Open the Companies workspace to see group net worth, owner cash and the number of operating businesses.*
 
+## One shipment, three businesses
+
+Nova Meridian Electronics needs 1,800 pounds of freight moved from Savannah to Fort Lauderdale. In this Sandbox playthrough, three businesses under Northline Holdings handle the job using the air-cargo pilot in Integrated shipments.
+
+1. **Win the customer job.** Northline Brokerage accepts the shipper’s $7,600 spot offer on Net 30 terms. It builds a single road–air–road booking and checks the pickup, flight connection and final delivery before committing.
+2. **Dispatch the pickup.** Northline Trucking sends its own tractor and dry van from Savannah to Atlanta for a $900 internal charge. The truck reaches the Atlanta terminal an hour before intake closes.
+3. **Hand off to the airline.** Northline Forwarding receives the freight at its leased Atlanta cargo terminal and releases it to the contracted airline for the flight to Miami. The Atlanta handling fee is $180. In Miami, a contracted terminal hands the freight to a local carrier for the final delivery to Fort Lauderdale.
+4. **Invoice at delivery.** The brokerage issues one $7,600 customer invoice when the final road leg is delivered. The game also records the two internal bills and matching receivables, plus the bills for the outside flight, Miami handling and delivery truck.
+5. **Collect and reconcile.** The customer pays the full $7,600 and the two internal bills settle. The booking estimated $3,474.78 in direct shipment costs at group level, leaving $4,125.22 before company overhead. The consolidated figures eliminate the $900 trucking charge and $180 handling charge between sister companies while retaining the underlying operating costs.
+
 ## Finance and cash flow
 
 A profitable job can still leave you short of cash. If the carrier gets paid before the shipper pays you, the gap shows up in the forecast. These decisions apply across the businesses you run.
