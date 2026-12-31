@@ -10,6 +10,39 @@ The decisions are the game. Will a cheaper carrier still make the cutoff? Can a 
 
 *Open a shipment from the network map and review a recovery option when a connection is at risk.*
 
+## Finance and cash flow
+
+A profitable job can still leave you short of cash. If the carrier gets paid before the shipper pays you, the gap shows up in the forecast. These decisions apply across the businesses you run.
+
+- **Job profit.** Compare the quote with the final result. See what fuel, labor or contract crew, maintenance, handling and allocated overhead did to the margin.
+- **Customer credit and invoices.** Set credit limits, negotiate deposits and payment terms, and handle disputes, partial payments, late interest and installment plans. Compare waiting for payment with factoring an invoice for earlier cash.
+- **Cash flow and reporting.** Track expected receipts against supplier bills, payroll, leases and loans. Review downside scenarios and drill into the bills and receipts behind a projected cash shortfall.
+- **Financing and operating expenses.** Compare cash purchases, leases and loans for trucks, aircraft and facilities. Company credit affects available terms. Review cash due up front and ongoing payments before you commit.
+
+![Invoice collection and cash forecast](screenshots/invoice-collections.png)
+
+*See how an expected late payment changes the cash forecast while the contractual due date stays on the invoice.*
+
+![Profit-to-cash report](screenshots/profit-to-cash.png)
+
+*Review company profit alongside cash, customer receivables and supplier bills.*
+
+![Recurring operating costs](screenshots/operating-expenses.png)
+
+*Compare vendor quotes and schedule recurring expenses so they appear in accounts payable and the cash forecast.*
+
+![Invoice details and open balance](screenshots/invoice-balance.png)
+
+*Review the original charge, the outstanding balance and the cash forecast together.*
+
+![Warehouse financing](screenshots/warehouse-loan.png)
+
+*See the simulated company credit rating, down payment, monthly payments and total interest before financing a facility.*
+
+![Aircraft lease buyout](screenshots/aircraft-buyout.png)
+
+*See how eligible lease payments reduce the buyout price, then compare the cash due and loan terms.*
+
 ## Trucking and dispatch
 
 Start with a truck and trailer. Match equipment to freight, compare a full truckload with compatible partial loads, and queue work for each driver. See how empty miles, fuel, wages, maintenance and rest affect the profit before you book.
@@ -81,17 +114,5 @@ Lease or buy aircraft and run one-way, round-trip and multi-stop private charter
 ![Charter prepayment and payout](screenshots/charter-payout.png)
 
 *See the fare collected at booking. One invoice covers the itinerary after the final leg.*
-
-## The business behind each job
-
-Hire staff or use contractors, lease equipment and keep an eye on cash. Compare estimated and actual job profit, see when invoices are expected to clear and decide how to handle late payments. Play a founder campaign for a structured start or build your own company in Sandbox.
-
-![Invoice collection and cash forecast](screenshots/invoice-collections.png)
-
-*See how an expected late payment changes the cash forecast while the contractual due date stays on the invoice.*
-
-![Profit-to-cash report](screenshots/profit-to-cash.png)
-
-*Review company profit alongside cash, customer receivables and supplier bills.*
 
 Screenshots are from Freight Dominion demo careers. Companies, transactions and contact details are simulated.
