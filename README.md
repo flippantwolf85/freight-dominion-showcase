@@ -45,7 +45,12 @@ A profitable job can still leave you short of cash. If the carrier gets paid bef
 
 ## Trucking and dispatch
 
-Start with a truck and trailer. Match equipment to freight, compare a full truckload with compatible partial loads, and queue work for each driver. See how empty miles, fuel, wages, maintenance and rest affect the profit before you book.
+Build a road carrier one truck at a time. The goal is to keep the truck earning across several days of work, even when the next paying load starts somewhere else.
+
+- **Choose the right freight.** Match dry van, refrigerated or open-deck loads to your trailer. Compare a dedicated full truckload with a shared run of compatible partial loads and check every delivery window.
+- **Build a driver’s schedule.** Line up several days of loads, look for a paying backhaul and decide how far to send an empty truck to the next pickup. The preview checks driving hours, rest, equipment availability and cost.
+- **Protect a booked pickup.** Set limits for empty miles, cost and pickup buffer per truck. Let dispatch book an eligible replacement or send the truck empty after a cancellation, and review moves that need your approval.
+- **Grow the fleet.** Hire mileage-paid drivers or contract coverage, plan maintenance for trucks and trailers, and compare the extra revenue a second rig could earn with its lease and operating costs.
 
 ![Trucking dispatch cost and timing](screenshots/trucking-dispatch.png)
 
@@ -55,9 +60,14 @@ Start with a truck and trailer. Match equipment to freight, compare a full truck
 
 *Set the pickup buffer, maximum empty miles and cost limits dispatch uses when trying to protect the next load.*
 
-## Brokerage and sourcing
+## Freight brokerage and carrier sourcing
 
-Win a one-off shipment or a recurring lane. Negotiate with the customer, then compare carrier rates or run a multi-lane tender. The rates and service terms you agree on carry into booking and invoicing.
+Find customers with freight to move, agree on what they will pay, and buy transport from carriers. A high customer rate only helps if you can cover the work at a cost and service level that leave room for profit.
+
+- **Take the work you want.** Search individual loads, recurring opportunities and published lanes. Negotiate a single load or sign a recurring shipper agreement before sourcing the carrier.
+- **Compare carriers and terms.** Check service coverage, equipment and qualification. See rates, fuel surcharges, handling and payment terms. On road freight, compare a flat rate with a price per billable mile.
+- **Run an RFQ or tender.** Invite carriers to bid, check whether their paperwork can clear before the deadline, and evaluate and award individual lanes. Use spot capacity for an urgent release or source a later one.
+- **Turn a lane into steady work.** Compare spot quotes against regional rate cards and contracted rates. Assign a primary and backup, then let eligible releases book automatically and send exceptions to your Decision Queue.
 
 ![Recurring freight enquiry](screenshots/recurring-freight.png)
 
@@ -69,7 +79,12 @@ Win a one-off shipment or a recurring lane. Negotiate with the customer, then co
 
 ## International freight forwarding
 
-Say two shippers in Alabama have freight headed to China. Arrange the pickups, combine compatible cargo into one container, book space on a sailing and coordinate clearance and final delivery. If the terminal cutoff is missed, compare replacement departures on the same shipment.
+A customer in Alabama needs freight delivered to China. Build the door-to-door plan, then handle the customs, warehouse and carrier handoffs along the way.
+
+- **Compare the entire route.** Price the available road, rail, ocean or air options. Check delivery dates, handling costs and margin, then book pickup, the main leg and final delivery.
+- **Fill a shared container.** Combine compatible shipments from multiple customers. Mix shipper drop-offs with arranged pickups, reserve a sailing, and decide what to roll to a later departure if it misses cutoff.
+- **Manage documents and custody.** Prepare commercial invoices, packing lists and customs declarations. Follow who has the freight at each handoff, from the pickup carrier through the terminal to the consignee.
+- **Recover without starting over.** If cargo misses intake or customs holds it, compare later departures on the same shipment. After deconsolidation, compare one combined delivery run with separate trips while keeping the ocean booking.
 
 ![Consolidation Desk](screenshots/consolidation-desk.png)
 
@@ -87,21 +102,57 @@ Say two shippers in Alabama have freight headed to China. Arrange the pickups, c
 
 *Open a printable shipment record with shipper, carrier and consignee details.*
 
-## Warehousing and managed logistics
+## Warehousing and third-party logistics (3PL)
 
-Run warehouse and cross-dock work for customers, or take on a 4PL account and coordinate its carriers and facilities. Set service commitments, manage recurring shipments and follow the handoffs across providers.
+Sell storage, handling and transport services directly to customers. A warehouse can earn rent from occupied space, move freight through quickly, or support a larger distribution contract.
+
+- **Receive and stage freight.** Book customer warehouse orders, check how many pallet positions are occupied, and see when freight is ready for outbound pickup.
+- **Choose storage or cross-docking.** Charge for storage and handling, or transfer freight from inbound to outbound transport with minimal storage. Book the outbound carrier when the freight is ready.
+- **Operate part of the route.** Plan a 3PL customer account around the transport you can provide. Use your own equipment on an operated leg and arrange other legs where needed.
+- **Expand a working facility.** Lease or buy a site and add capacity or handling equipment. Compare what the upgrade costs against added pallet space, handling costs and turnaround.
+
+![Warehouse cross-dock order](screenshots/warehouse-cross-dock.png)
+
+*See pallet capacity, handling revenue and when a customer’s freight will be ready for the outbound carrier.*
+
+## 4PL control tower
+
+Run a customer’s network across multiple providers. The customer pays a management fee for coordinating the work, and the account tracks how well you meet the service promise.
+
+- **Design the customer’s service.** Pick up an enquiry, compare routes, agree on the delivery target, recurring volume and management fee, then sign the account.
+- **Assign providers by leg.** Run carrier sourcing for individual legs, use an awarded rate or find spot coverage. Set primary and backup providers and share cross-dock capacity between accounts.
+- **Delegate and recover.** Let your team book within the authority you set. Open the affected release when a carrier cancels or a connection goes at risk, then compare replacements or handle an escalation.
+- **Review account performance.** See on-time delivery, provider charges passed through to the customer, management fees, service credits and contribution margin in the account statements.
 
 ![4PL customer shipment release](screenshots/managed-logistics.png)
 
 *Review a shipment under a recurring managed account and allocate providers before booking.*
 
+## Port and rail operations
+
+Start the intermodal scenario with a leased cross-dock. Build a network that connects local truck moves with inland rail terminals and ocean gateways where the routes are available.
+
+- **Start with a local dock.** Choose local cross-docking or stage a forwarding shipment. Reserve pallet positions for freight moving through the facility and budget for handling and monthly rent.
+- **Plan inland-to-port freight.** Compare direct trucking with truck-to-rail options, then arrange the short truck legs that connect inland facilities, rail terminals and seaports.
+- **Choose how to transfer cargo.** Compare a sealed container transfer with rail-to-truck transloading for eligible dry freight. Each plan has its own handling appointment and costs.
+- **Manage departures and handoffs.** Reserve carrier space, check terminal intake windows and container appointments, and coordinate a replacement departure if an inbound load misses the connection.
+
+![Port and Intermodal Operator opening chapter](screenshots/intermodal-operator-campaign.png)
+
+*Start at a leased Birmingham cross-dock and choose the first service you’ll offer.*
+
 ![Door-to-door shipment timeline](screenshots/multimodal-handoffs.png)
 
 *Follow the stages of a shared shipment from Savannah through the ports and onward to the Netherlands.*
 
-## Business aviation
+## Business aviation and private charters
 
-Lease or buy aircraft and run one-way, round-trip and multi-stop private charters. Match each itinerary to aircraft range, runway length, seating and crew availability. Fly with a simulated crew, or fly the trip yourself in Microsoft Flight Simulator 2024 or X-Plane.
+Run a private charter company. The jet you choose changes the trips you can accept, the fare you can charge and the flying hours you need to cover your costs.
+
+- **Choose a fleet and find work.** Compare lease costs and break-even flying hours, then search from the aircraft’s current airport. See if a repositioning leg makes sense when the next customer is elsewhere.
+- **Price the whole itinerary.** Book a one-way, round-trip or multi-stop request, or sign a series of dated flights. Review fares, operating costs and any layover on each leg. Prepaid spot trips apply the payment to the final invoice.
+- **Assign the aircraft and crew.** Check passenger count, range, runway length, maintenance and crew availability. Assign a rested captain and copilot where the aircraft requires two pilots, or book a contract crew.
+- **Choose who flies.** Let the simulated crew fly or take the controls in Microsoft Flight Simulator 2024 or X-Plane. The game can track the flight and use verified fuel burn in the trip payout.
 
 ![Round-trip charter itinerary](screenshots/charter-itinerary.png)
 
@@ -114,5 +165,14 @@ Lease or buy aircraft and run one-way, round-trip and multi-stop private charter
 ![Charter prepayment and payout](screenshots/charter-payout.png)
 
 *See the fare collected at booking. One invoice covers the itinerary after the final leg.*
+
+## Air cargo operations
+
+Run a cargo fleet with its own freight assignments. A promising lane still depends on what the aircraft can carry, where it can land and what you can earn after the outbound trip.
+
+- **Find freight from the aircraft’s airport.** Search eligible cargo at the current base, or check an outbound lane from a smaller airport when a practical route is available.
+- **Match cargo to the aircraft.** Check payload, range, runway length and whether the shipment requires a dedicated freighter. Cargo offers can include parcels, belly freight or main-deck shipments, depending on the aircraft.
+- **Price the destination as well as the outbound.** Check operating costs, rental or lease charges and the return market. Compare taking the shipment with waiting for a better assignment or repositioning empty.
+- **Dispatch and track the work.** Reserve the aircraft and crew, follow departure and arrival, and review the delivered job’s costs and invoice.
 
 Screenshots are from Freight Dominion demo careers. Companies, transactions and contact details are simulated.
